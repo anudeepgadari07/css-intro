@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        #internal{
+            background-color: blanchedalmond;
+            color: blueviolet;
+        }
+        #color{
+            background-color: rgb(233, 212, 93);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>CSS INTRO</h1>
+    <P style="background-color: rgba(66, 63, 63, 0.791); color: aliceblue;">
+        A comprehensive CSS course covers everything from basic syntax to advanced concepts like Flexbox, Grid, 
+        responsive design, and animation, allowing you to style HTML effectively and create professional, visually 
+        appealing websites.
+    </P>
+        
+            <h3>Three Ways to Insert CSS into html:</h3>
+            <details>
+            <summary>Inline Styling</summary>
+            <p>Adding CSS rules directly inside an HTML element using the style attribute.
+                This styles only that specific element.
+            </p>
+                <strong><h4 style="color: blue;">This color is made using inline styling.</h4></strong>
+            </details>
+            <details>
+            <summary>Internal Styling</summary>
+            <p> Writing CSS inside a style tag within the 
+            head section of the HTML document. 
+            This applies styles to the whole page.</p>
+            <h4 id="internal">This background color and color is made using internal styling.</h4>
+            </details>
+            <details>
+            <summary>External Styling</summary>
+            <p>
+                Creating a separate .css file with all your styles and linking it to the HTML using a <link> tag
+                in the <head> section. This is best practice to style multiple pages consistently.
+            </p>
+            <h4 class="external">This color is given using external Style sheet.</h4>
+
+            </details>
+        
+        <h3>SPACIFICITY/PRIORITY:</h3>
+        <p>The priority order of CSS styles when multiple types are applied to the same HTML element is:
+<ul id="color">
+<li>Inline CSS (styles applied directly on the HTML element via the style attribute) has the highest priority and will override all other styles.</li>
+
+<li>Internal CSS (embedded within a style tag in the HTML document's head) is next in priority. It overrides external CSS but can be overridden by inline CSS.</li>
+
+<li>External CSS (styles in a separate .css file linked via link in the HTML head) has the lowest priority among these three types.</li>
+
+Additionally, within internal and external CSS, priority can also depend on selector specificity and the order of rules written (later rules override earlier ones if selectors have equal specificity).
+
+        </ul>
+
+</p>
+<h3>SELECTORS</h3>
+<p>
+    CSS selectors are patterns used to select and target HTML elements on a webpage so that you can apply CSS styles to them. 
+    They determine which elements in the HTML document the styles will affect.
+    There are several common types of CSS selectors:
+<ul class="externals">
+<li>Element (Type) Selector: Selects all elements of a given type/tag. For example, p selects all  elements.</p></li>
+
+<li>Class Selector: Selects elements with a specific class attribute, denoted with a period (.). For example, .menu targets all elements with class="menu".</li>
+
+<li> Selector: Selects a single element by its unique ID attribute, using a hash (#) prefix. For example, #header targets the element with id="header".</li>
+
+
+<li>Universal Selector: Selects all elements, denoted by an asterisk (*).</li>
+
+
+<li><strong>Selector:</strong> Selects elements based on the presence or value of an attribute. For example, input[type="text"] selects all text input fields.</li>
+
+<li>Group Selector: Allows grouping multiple selectors separated by commas to apply the same styles. For example, h1, h2, p applies styles to all those element types.</li>
+
+<li>Pseudo-class Selector: Targets elements based on their state or position, such as :hover for when an element is hovered over or :nth-child(2) to select the second child element.</li>
+</ul>
+Selectors provide fine control over styling by specifying which HTML elements receive certain CSS rules based on their tag name, class, ID, attributes, relationships, or state.
+</p>
+</body>
+</html>
